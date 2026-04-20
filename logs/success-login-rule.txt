@@ -1,0 +1,6 @@
+sudo journalctl -u ssh | grep "Accepted password"
+Apr 19 20:44:16 devil sshd-session[115423]: Accepted password for testuser from 127.0.0.1 port 33828 ssh2
+Apr 20 10:38:06 devil sshd-session[13602]: Accepted password for testuser from 127.0.0.1 port 36686 ssh2
+Apr 20 11:31:50 devil sshd-session[40670]: Accepted password for testuser from 127.0.0.1 port 47746 ssh2
+Apr 20 12:55:08 devil sshd-session[21802]: Accepted password for testuser from 127.0.0.1 port 33750 ssh2
+                                                                                                             

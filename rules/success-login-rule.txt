@@ -1,0 +1,11 @@
+Rule Name: Successful Login Detection
+
+Index: wazuh-alerts*
+Query:
+full_log : "Accepted password"
+
+Condition:
+Trigger alert if count > 1
+
+Description:
+Detects successful SSH login

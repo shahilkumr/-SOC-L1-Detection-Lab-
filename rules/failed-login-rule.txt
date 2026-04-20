@@ -1,0 +1,11 @@
+Rule Name: Failed Login Detection
+
+Index: wazuh-alerts*
+Query:
+full_log : "Failed password"
+
+Condition:
+Trigger alert if count > 5 in 1 minute
+
+Description:
+Detects brute-force SSH login attempts
